@@ -1,0 +1,12 @@
+{
+    "name": "Report",
+    "module": "Super-crm-26836a0c",
+    "doctype": "DocType",
+    "fields": [
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "label": "Title"
+        }
+    ]
+}
